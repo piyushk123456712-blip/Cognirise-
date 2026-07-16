@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cognirise — Practice & Mock Tests (Class 10 & 12)</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Fuse.js for fuzzy local AI -->
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+  <!-- jsPDF for certificate generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Cognirise</div>
+    <div class="founder">Founder: Piyush Kumar</div>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar">
+      <h3>Choose Class</h3>
+      <select id="class-select">
+        <option value="class10">Class 10</option>
+        <option value="class12">Class 12</option>
+      </select>
+
+      <h3>Subjects</h3>
+      <ul id="subject-list" class="list"></ul>
+
+      <h3>Chapters</h3>
+      <ul id="chapter-list" class="list"></ul>
+
+      <div class="coins">
+        Coins: <span id="coin-count">0</span>
+        <button id="coin-history-btn">History</button>
+      </div>
+
+      <div class="local-ai">
+        <button id="ai-open">Open Local AI (free)</button>
+      </div>
+
+      <nav class="links">
+        <a href="privacy.html" target="_blank">Privacy Policy</a>
+        <a href="terms.html" target="_blank">Terms & Services</a>
+        <a href="https://whatsapp.com/channel/0029Va4m0xFJ93wel8quoZ2A" target="_blank">WhatsApp Channel</a>
+      </nav>
+    </aside>
+
+    <section class="content">
+      <div id="chapter-title" class="chapter-title">Select a subject & chapter</div>
+
+      <div id="question-list" class="questions"></div>
+
+      <div class="controls">
+        <button id="load-more">Load 20 more</button>
+        <button id="start-quiz">Start Quiz</button>
+        <button id="finish-quiz">Finish & Get Certificate</button>
+      </div>
+
+      <div id="score-panel" class="score-panel hidden">
+        <div>Your Score: <span id="score-value">0</span>%</div>
+        <button id="download-cert" class="btn-primary">Download Certificate</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Ad scripts provided by user -->
+  <!-- Social bar ads -->
+  <script src="https://pl30318866.effectivecpmnetwork.com/88/58/bb/8858bbe622247e8eff88dec43de8c8ca.js"></script>
+
+  <!-- Native banner ads placeholder (will be inserted in ad slots) -->
+  <script async="async" data-cfasync="false" src="https://pl30318867.effectivecpmnetwork.com/be32d02e0942e6dfdd2a3aace7b439f1/invoke.js"></script>
+  <div id="container-be32d02e0942e6dfdd2a3aace7b439f1" style="display:none"></div>
+
+  <!-- Banner 320*50 -->
+  <script>
+    atOptions = {
+      'key' : '2bec36dcc0420dae701547efe200b2ca',
+      'format' : 'iframe',
+      'height' : 50,
+      'width' : 320,
+      'params' : {}
+    };
+  </script>
+  <script src="https://www.highperformanceformat.com/2bec36dcc0420dae701547efe200b2ca/invoke.js"></script>
+
+  <!-- Banner 468*60 -->
+  <script>
+    atOptions = {
+      'key' : '52fd0d90befc7cb1ccc98f5cb1107d64',
+      'format' : 'iframe',
+      'height' : 60,
+      'width' : 468,
+      'params' : {}
+    };
+  </script>
+  <script src="https://www.highperformanceformat.com/52fd0d90befc7cb1ccc98f5cb1107d64/invoke.js"></script>
+
+  <!-- Main app script -->
+  <script src="app.js"></script>
+
+  <!-- Certificate smartlink (will be used on download click) -->
+  <!-- Smartlink provided: https://www.effectivecpmnetwork.com/yafmt03w6?key=b93a2e046bc3e4d661aef48a4bdd1b09 -->
+</body>
+</html>

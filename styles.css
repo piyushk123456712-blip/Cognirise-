@@ -1,0 +1,50 @@
+:root{
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --accent:#2b6ef6;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, Arial, sans-serif;
+  background:var(--bg);
+  color:#111827;
+}
+.site-header{
+  background:linear-gradient(90deg,#0f172a,#1e3a8a);
+  color:white;
+  padding:14px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.brand{font-weight:700;font-size:1.2rem}
+.container{display:flex;gap:18px;padding:18px;max-width:1200px;margin:18px auto}
+.sidebar{width:260px;background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.content{flex:1;background:var(--card);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.list{list-style:none;padding:0;margin:0;max-height:240px;overflow:auto}
+.list li{padding:8px;border-radius:6px;cursor:pointer}
+.list li:hover{background:#f1f5f9}
+.chapter-title{font-size:1.1rem;margin-bottom:12px}
+.questions{display:flex;flex-direction:column;gap:10px}
+.question-card{padding:12px;border-radius:8px;background:linear-gradient(180deg,#fff,#f8fafc);border:1px solid #eef2f7}
+.question-meta{font-size:0.9rem;color:var(--muted);margin-bottom:6px}
+.options{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.option{padding:8px;border-radius:6px;border:1px solid #e6edf7;cursor:pointer}
+.option.correct{background:#dcfce7;border-color:#10b981}
+.option.wrong{background:#fee2e2;border-color:#ef4444}
+.hint-btn{float:right;background:var(--accent);color:white;padding:6px 10px;border-radius:6px;border:0;cursor:pointer}
+.controls{margin-top:12px;display:flex;gap:8px}
+.btn-primary{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;border:0;cursor:pointer}
+.hidden{display:none}
+.ad-slot{padding:8px;border:1px dashed #e6e6e6;border-radius:8px;position:relative;background:#fff}
+.ad-close{position:absolute;top:6px;right:8px;background:#fff;border:0;padding:4px;border-radius:50%;cursor:pointer}
+.coins{margin-top:12px}
+.score-panel{margin-top:12px;padding:12px;border-radius:8px;background:#f0fdf4;border:1px solid #bbf7d0}
+footer{padding:16px;text-align:center;color:var(--muted)}
+/* responsive */
+@media(max-width:900px){
+  .container{flex-direction:column;padding:12px}
+  .sidebar{width:100%}
+}
